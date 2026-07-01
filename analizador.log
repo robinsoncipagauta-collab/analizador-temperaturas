@@ -1,0 +1,13 @@
+2026-06-24 12:16:11 INFO: Inicio de ejecución para: D:\Python\no_existe.csv
+2026-06-24 12:16:11 WARNING: Ruta no encontrada: D:\Python\no_existe.csv
+2026-06-24 12:16:11 INFO: Ejecución finalizada para archivo: D:\Python\no_existe.csv
+2026-06-24 12:22:24 INFO: Inicio de ejecución para: D:\Python
+2026-06-24 12:22:24 WARNING: Se proporcionó un directorio en lugar de archivo: D:\Python
+2026-06-24 12:22:24 INFO: Ejecución finalizada para archivo: D:\Python
+2026-06-24 12:23:36 INFO: Inicio de ejecución para: D:\Python
+2026-06-24 12:23:36 WARNING: Se proporcionó un directorio en lugar de archivo: D:\Python
+2026-06-24 12:23:36 INFO: Ejecución finalizada para archivo: D:\Python
+2026-06-24 12:24:26 INFO: Inicio de ejecución para: .\vacio.csv
+2026-06-24 12:24:26 INFO: Ejecución finalizada para archivo: .\vacio.csv
+2026-06-24 12:25:43 INFO: Inicio de ejecución para: .\prueba_invalidas.csv
+2026-06-24 12:25:43 INFO: Ejecución finalizada para archivo: .\prueba_invalidas.csv
