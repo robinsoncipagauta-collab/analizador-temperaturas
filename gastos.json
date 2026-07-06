@@ -1,0 +1,26 @@
+[
+  {
+    "fecha": "2026-06-24",
+    "categoria": "comida",
+    "descripcion": "almuerzo",
+    "monto": 12.5
+  },
+  {
+    "fecha": "2026-06-24",
+    "categoria": "transporte",
+    "descripcion": "bus",
+    "monto": 2.8
+  },
+  {
+    "fecha": "2026-07-01",
+    "categoria": "comida",
+    "descripcion": "desayuno",
+    "monto": 3.5
+  },
+  {
+    "fecha": "2026-07-01",
+    "categoria": "comida",
+    "descripcion": "cena",
+    "monto": 8.0
+  }
+]
